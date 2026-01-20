@@ -1,0 +1,251 @@
+Enrolment_ID,Age,Gender,State,District,Mobile_Linked,Mobile_Hash,Operator_ID,Biometric_Quality_Score,Enrolment_Type,Status,Timestamp,Hour,Enrolment_Type_Code,Anomaly_Score,Anomaly
+d0e50ec5-4f41-44a5-b4ae-b7643f3f547b,26,F,Bihar,Patna,Yes,17757,OP_99991,14.29,New,Rejected,2025-04-10 22:52:00,22,1,-1,Anomaly
+71e3d466-52f4-4cea-b785-23a9485189e8,0,M,Maharashtra,Pune,Yes,96884,OP_1801,76.95,New,Approved,2025-08-25 17:39:00,17,1,-1,Anomaly
+28ab3f27-f9f7-42eb-9b2d-72577916ab32,41,M,Delhi,North Delhi,Yes,78144,OP_99991,21.12,New,Rejected,2025-12-31 23:07:00,23,1,-1,Anomaly
+ec959751-8e1a-4f2e-a81f-c7763a404f7f,0,F,Maharashtra,Nagpur,Yes,79021,OP_1504,80.87,New,Approved,2025-04-27 16:32:00,16,1,-1,Anomaly
+53943b0f-ea94-49c6-bb94-b279230911ef,4,M,Karnataka,Bangalore,Yes,71776,OP_1533,72.57,New,Approved,2025-12-12 17:11:00,17,1,-1,Anomaly
+ee1b17aa-da76-43cd-947a-782a0abf2fe2,2,M,Delhi,New Delhi,Yes,43454,OP_99991,31.48,Update,Rejected,2025-10-15 22:27:00,22,0,-1,Anomaly
+c290b936-99b6-461a-b2e7-3f3773115952,12,F,Uttar Pradesh,Kanpur,Yes,98998,OP_1738,72.03,New,Approved,2025-11-14 09:28:00,9,1,-1,Anomaly
+34f0967c-7b8a-44b9-b93a-9e07940f21fe,85,F,Maharashtra,Nagpur,Yes,9158,OP_1587,98.61,New,Approved,2025-04-02 14:21:00,14,1,-1,Anomaly
+f1a6d14e-4bb4-45c9-a765-ea39c0b6d201,44,F,Karnataka,Bangalore,Yes,17757,OP_99991,38.42,Update,Rejected,2025-09-21 23:11:00,23,0,-1,Anomaly
+5180c0fb-ebef-4b22-8ebd-a5e4ca70b892,62,M,Uttar Pradesh,Varanasi,Yes,87391,OP_99991,38.91,Update,Rejected,2025-03-27 22:36:00,22,0,-1,Anomaly
+5503b1fd-41ae-41ec-b9f5-48637e428205,88,M,Karnataka,Mysore,Yes,44228,OP_1979,73.52,New,Approved,2025-05-02 09:55:00,9,1,-1,Anomaly
+8ab53c82-085d-4b0f-93fd-883ae18fcf02,38,M,Bihar,Patna,Yes,16196,OP_99991,19.16,New,Rejected,2025-10-30 22:03:00,22,1,-1,Anomaly
+a6e2b69c-557a-49a7-8847-083ead5ac938,86,M,Delhi,New Delhi,Yes,52767,OP_1200,98.54,New,Approved,2025-04-19 12:16:00,12,1,-1,Anomaly
+a0bcb76c-c1fd-4519-b0ef-27daac25c202,37,M,Bihar,Patna,Yes,17757,OP_99991,37.22,Update,Rejected,2025-04-10 22:43:00,22,0,-1,Anomaly
+3534ba27-916a-4dde-b2bb-e401e46ca28f,87,F,Bihar,Gaya,Yes,80466,OP_1158,90.52,New,Approved,2025-01-05 09:49:00,9,1,-1,Anomaly
+e4df0cb0-6d0b-4828-a5be-03bf2f3338ca,2,M,Maharashtra,Nagpur,Yes,40778,OP_99991,28.11,Update,Rejected,2025-06-03 22:21:00,22,0,-1,Anomaly
+0182adaf-6d4d-48d0-9914-294faf13c184,45,M,Delhi,North Delhi,Yes,5728,OP_1887,98.64,New,Approved,2025-04-17 09:08:00,9,1,-1,Anomaly
+2aa8f5a1-a692-462e-ac25-22237327094c,0,F,Uttar Pradesh,Lucknow,Yes,27009,OP_1924,72.04,New,Approved,2025-04-19 13:49:00,13,1,-1,Anomaly
+96fbb8c4-8898-4eca-9940-78997970cfa6,28,M,Bihar,Gaya,Yes,91494,OP_99991,39.29,New,Rejected,2025-02-14 23:15:00,23,1,-1,Anomaly
+18b1ba63-d87c-413c-83cc-fd5612e0379a,86,M,Karnataka,Bangalore,Yes,56821,OP_1930,75.82,New,Approved,2025-08-11 09:46:00,9,1,-1,Anomaly
+128b45d6-17e8-49fb-aded-90a87fc002ba,67,M,Delhi,New Delhi,Yes,73580,OP_1675,97.94,New,Approved,2025-08-16 09:40:00,9,1,-1,Anomaly
+ed72a745-8b7e-4816-b696-65fa66beb54f,4,M,Karnataka,Mysore,Yes,73224,OP_1112,70.2,New,Approved,2025-10-09 13:43:00,13,1,-1,Anomaly
+23a09c5c-6501-4cb7-8d34-156ddc88afd7,26,F,Bihar,Gaya,Yes,17757,OP_99991,14.79,New,Rejected,2025-11-30 23:24:00,23,1,-1,Anomaly
+444e4593-6ae8-4345-afc3-44b22b20ca15,74,M,Bihar,Patna,Yes,6882,OP_1988,98.7,New,Approved,2025-04-05 17:41:00,17,1,-1,Anomaly
+0f4d93cd-3de7-497b-8ea7-ebaf0dda895c,86,F,Karnataka,Mysore,Yes,17956,OP_1846,95.84,New,Approved,2025-03-24 11:16:00,11,1,-1,Anomaly
+c4bcdaa4-7f16-45a4-a07c-0233cf123ca6,23,M,Bihar,Gaya,Yes,60190,OP_1606,98.87,New,Approved,2025-08-17 09:09:00,9,1,-1,Anomaly
+8eb623a2-1ccc-4844-a554-69e0c52b313f,7,M,Karnataka,Bangalore,Yes,40656,OP_99991,26.98,New,Rejected,2025-01-16 23:22:00,23,1,-1,Anomaly
+e68d35c3-1349-4abb-a5de-506db0582574,58,F,Karnataka,Bangalore,Yes,91941,OP_99991,23.36,Update,Rejected,2025-03-19 23:13:00,23,0,-1,Anomaly
+d1b4f4c7-27a5-43a8-9e87-133c9e5c2768,78,F,Karnataka,Mysore,Yes,32804,OP_1218,97.49,New,Approved,2025-04-07 15:57:00,15,1,-1,Anomaly
+1e19d10a-48f4-4ec7-af2e-5cb046883246,40,M,Maharashtra,Mumbai,Yes,17757,OP_99991,11.64,New,Rejected,2025-03-25 23:53:00,23,1,-1,Anomaly
+ea5ba5a5-6871-4c9c-916c-2f544f9b226c,2,M,Uttar Pradesh,Varanasi,Yes,46009,OP_1578,72.0,Update,Approved,2025-09-26 09:06:00,9,0,-1,Anomaly
+ad827313-95b7-49e4-8453-3ad752d3816c,15,F,Bihar,Gaya,Yes,74998,OP_99991,19.28,Update,Rejected,2025-08-06 22:14:00,22,0,-1,Anomaly
+3584ea91-ceb9-474f-aa9e-0378d2349aaa,10,M,Bihar,Patna,Yes,11964,OP_1616,70.42,New,Approved,2025-02-27 13:20:00,13,1,-1,Anomaly
+b987c8c6-b7f4-493a-862f-aaa912fc013c,86,M,Bihar,Patna,Yes,25238,OP_1506,96.18,Update,Approved,2025-08-02 09:04:00,9,0,-1,Anomaly
+0513428e-fd7a-40db-9dbe-8a4afbd26a73,86,M,Maharashtra,Nagpur,Yes,38490,OP_99991,10.54,Update,Rejected,2025-12-30 22:42:00,22,0,-1,Anomaly
+54eab5ab-58c4-4759-ad36-bafee9cfb8e7,3,M,Delhi,New Delhi,Yes,22954,OP_1632,98.61,New,Approved,2025-08-31 10:32:00,10,1,-1,Anomaly
+fe4a5e45-5fe5-440c-8883-2a70020a1096,78,F,Uttar Pradesh,Varanasi,Yes,97847,OP_1320,96.7,New,Approved,2025-07-18 16:59:00,16,1,-1,Anomaly
+1aac6b2d-f613-47e4-86ed-f519bb922fe4,18,F,Delhi,North Delhi,Yes,31143,OP_1319,70.29,New,Approved,2025-06-29 16:47:00,16,1,-1,Anomaly
+02716bb1-5ebe-4aee-a46a-87aa3d98f055,1,F,Delhi,New Delhi,Yes,73079,OP_1675,93.74,New,Approved,2025-03-30 14:36:00,14,1,-1,Anomaly
+2ce5d3ef-9d65-4afa-b573-c0efb5c121e8,43,M,Uttar Pradesh,Varanasi,Yes,17757,OP_99991,37.77,Update,Rejected,2025-08-08 22:19:00,22,0,-1,Anomaly
+84ba6da5-511c-4504-9371-887183f2d091,64,M,Maharashtra,Nagpur,Yes,72630,OP_99991,26.01,Update,Rejected,2025-09-28 22:28:00,22,0,-1,Anomaly
+65330d37-aa40-4b86-99c1-e4d97df33a3f,86,M,Uttar Pradesh,Varanasi,Yes,55511,OP_1579,98.22,New,Approved,2025-03-04 09:03:00,9,1,-1,Anomaly
+8a6c17e3-564c-40c0-a465-63b0bf683c4b,63,M,Maharashtra,Nagpur,Yes,52176,OP_99991,18.39,Update,Rejected,2025-03-30 22:28:00,22,0,-1,Anomaly
+508806a2-d394-48dd-8a5d-af14ea5b6e15,2,F,Bihar,Gaya,Yes,58519,OP_1795,97.17,New,Approved,2025-05-24 15:32:00,15,1,-1,Anomaly
+2a3ebc05-0e77-46f2-bd59-0fbbcaa0b0fd,30,F,Uttar Pradesh,Varanasi,Yes,17757,OP_99991,21.66,New,Rejected,2025-01-04 23:21:00,23,1,-1,Anomaly
+4e7f3720-ee97-44ae-ac73-6aabf55be39b,6,M,Uttar Pradesh,Varanasi,Yes,87788,OP_1761,76.99,New,Approved,2025-03-07 09:25:00,9,1,-1,Anomaly
+a3a78b18-585f-40db-b073-d76e6e622722,5,M,Bihar,Gaya,Yes,96433,OP_1770,72.41,New,Approved,2025-08-23 09:51:00,9,1,-1,Anomaly
+8a3a2b11-0ee4-46c7-8890-70216dcf82dd,87,M,Karnataka,Bangalore,Yes,90394,OP_1248,70.05,New,Approved,2025-04-30 16:11:00,16,1,-1,Anomaly
+a3e9f785-df9c-46fa-b46b-a51fc8b51aed,57,F,Uttar Pradesh,Lucknow,Yes,16711,OP_99991,16.18,New,Rejected,2025-10-07 23:38:00,23,1,-1,Anomaly
+39d79723-c2a3-474d-905d-d78a99cb4394,26,F,Bihar,Gaya,Yes,69215,OP_1252,98.88,New,Approved,2025-05-26 17:02:00,17,1,-1,Anomaly
+968ea58d-deda-4bb6-9fc0-bf76d61d83ee,3,F,Uttar Pradesh,Varanasi,Yes,21258,OP_1054,79.44,New,Approved,2025-05-27 09:27:00,9,1,-1,Anomaly
+78cd9c79-c48b-49a3-bcf1-5847d1c14d66,68,M,Maharashtra,Nagpur,Yes,62573,OP_99991,38.74,New,Rejected,2025-10-11 23:13:00,23,1,-1,Anomaly
+2ed03843-01a8-4fbe-b369-304bcf130c93,1,M,Uttar Pradesh,Kanpur,Yes,20876,OP_1133,76.25,New,Approved,2025-03-02 09:24:00,9,1,-1,Anomaly
+c3c9e8be-b83f-4f4b-bd15-8f46c4a897a6,25,F,Maharashtra,Mumbai,Yes,73582,OP_1317,98.76,New,Approved,2025-09-14 17:12:00,17,1,-1,Anomaly
+184c870e-82f4-4ee1-a841-2d7410b9ff6f,38,M,Maharashtra,Nagpur,Yes,17757,OP_99991,38.8,New,Rejected,2025-11-14 22:11:00,22,1,-1,Anomaly
+cc5cfb6e-04b9-4a58-9109-d8ef3195d437,86,M,Delhi,North Delhi,Yes,76281,OP_1358,70.24,New,Approved,2025-03-29 09:03:00,9,1,-1,Anomaly
+233dd3d6-bc2a-4541-b469-4f6722662206,2,M,Karnataka,Mysore,Yes,36853,OP_1080,79.05,New,Approved,2025-12-22 09:20:00,9,1,-1,Anomaly
+177c64a6-f616-414e-89ed-5043fc2d05f9,2,F,Maharashtra,Pune,Yes,2630,OP_99991,30.86,New,Rejected,2025-03-05 22:18:00,22,1,-1,Anomaly
+c21ad381-59ff-42a4-8b89-eba9d7b95f87,2,M,Bihar,Patna,Yes,40113,OP_1973,77.44,New,Approved,2025-02-04 16:48:00,16,1,-1,Anomaly
+ea4dc7f4-b324-477f-a226-198721e968bd,3,M,Delhi,North Delhi,Yes,81692,OP_1450,76.43,New,Approved,2025-09-29 09:16:00,9,1,-1,Anomaly
+262093c6-d3ed-47c7-ae57-30d450ae609b,52,F,Uttar Pradesh,Varanasi,Yes,34626,OP_99991,34.55,Update,Rejected,2025-10-30 22:01:00,22,0,-1,Anomaly
+5c30f8a4-3991-4ad5-a430-2d8f3d4c2214,1,M,Uttar Pradesh,Lucknow,Yes,20125,OP_1749,95.33,New,Approved,2025-11-23 12:12:00,12,1,-1,Anomaly
+8c8f1f35-aaa6-40a0-bee3-946cd29b35f2,77,F,Delhi,New Delhi,Yes,34400,OP_1121,98.24,New,Approved,2025-09-01 09:31:00,9,1,-1,Anomaly
+3b17215f-1792-493a-b359-b840a7c78f2d,89,M,Karnataka,Mysore,Yes,6429,OP_1794,97.8,Update,Approved,2025-01-07 09:50:00,9,0,-1,Anomaly
+87dccfb7-02b5-45c3-a425-6466f4cb98fd,28,F,Bihar,Patna,Yes,17757,OP_99991,11.05,Update,Rejected,2025-10-06 22:39:00,22,0,-1,Anomaly
+8fcf6ae7-6efe-4390-a34f-7e7ac0d0944a,3,M,Bihar,Gaya,Yes,91689,OP_1359,96.95,New,Approved,2025-01-13 15:10:00,15,1,-1,Anomaly
+10d6a507-2838-45d7-abc3-c6b9b6388594,29,M,Uttar Pradesh,Kanpur,Yes,2862,OP_99991,27.31,New,Rejected,2025-04-07 22:41:00,22,1,-1,Anomaly
+87371239-db6d-4bf6-8629-99a21b5b396b,31,M,Uttar Pradesh,Kanpur,Yes,25544,OP_1242,70.67,New,Approved,2025-07-10 09:07:00,9,1,-1,Anomaly
+1d9efcc0-7fd6-4945-89c1-ec203661a7a4,3,M,Uttar Pradesh,Lucknow,Yes,7031,OP_1455,70.55,New,Approved,2025-11-10 15:46:00,15,1,-1,Anomaly
+40277666-7341-46d6-bba0-5d7c79c59d01,3,F,Uttar Pradesh,Kanpur,Yes,47060,OP_1846,97.18,New,Approved,2025-08-29 09:52:00,9,1,-1,Anomaly
+9bade755-2e33-4251-ab78-7b2fe4c398b3,79,M,Uttar Pradesh,Kanpur,Yes,43384,OP_99991,16.83,New,Rejected,2025-09-25 23:28:00,23,1,-1,Anomaly
+2ee816fd-24e0-4b19-8386-21591e1ace64,7,F,Maharashtra,Mumbai,Yes,56721,OP_1842,90.28,New,Approved,2025-02-14 17:37:00,17,1,-1,Anomaly
+566b84b9-8405-41d3-9435-da2537cd3f94,0,M,Karnataka,Mysore,Yes,61413,OP_1014,71.24,New,Approved,2025-12-30 09:03:00,9,1,-1,Anomaly
+15f8856c-1aaf-4e4a-baa1-3e57c8dd3de6,40,M,Karnataka,Bangalore,Yes,17757,OP_99991,32.7,New,Rejected,2025-06-08 23:20:00,23,1,-1,Anomaly
+8f700406-407a-417a-9030-c8b1a5eeb38f,3,M,Maharashtra,Mumbai,Yes,15009,OP_1510,70.12,New,Approved,2025-10-01 16:54:00,16,1,-1,Anomaly
+e02195ed-381f-4cd7-aece-09ac66fc1c52,76,M,Maharashtra,Nagpur,Yes,10365,OP_1469,98.81,New,Approved,2025-01-03 11:52:00,11,1,-1,Anomaly
+50f37a6f-c123-4727-bef4-d5567658eee7,5,F,Maharashtra,Mumbai,Yes,64911,OP_1546,87.88,New,Approved,2025-07-21 17:10:00,17,1,-1,Anomaly
+5e86ee3a-4cdf-4fd5-b6bf-08c99bce5c2b,88,M,Delhi,North Delhi,Yes,77550,OP_1870,95.5,New,Approved,2025-02-28 17:25:00,17,1,-1,Anomaly
+e05cd588-27f6-43f2-9350-6207b9c54c08,53,M,Bihar,Patna,Yes,42219,OP_99991,13.08,Update,Rejected,2025-10-19 23:01:00,23,0,-1,Anomaly
+a89655c8-59aa-4c08-b8fe-03717f8eebf9,3,F,Maharashtra,Pune,Yes,72473,OP_1128,73.03,New,Approved,2025-07-14 16:56:00,16,1,-1,Anomaly
+2813b790-2efd-42b4-a392-ad4a7d177700,1,M,Delhi,New Delhi,Yes,17807,OP_1938,97.74,New,Approved,2025-10-07 11:41:00,11,1,-1,Anomaly
+b7804d64-a6c1-4e36-bade-eccda59dd105,37,M,Uttar Pradesh,Varanasi,Yes,52054,OP_99991,17.37,New,Rejected,2025-09-02 22:20:00,22,1,-1,Anomaly
+9b5bc122-4076-4573-a63a-9add5d807cd6,5,F,Bihar,Patna,Yes,64312,OP_1022,76.19,New,Approved,2025-06-21 17:14:00,17,1,-1,Anomaly
+847fdfb9-ac18-48db-b2bf-237c96568190,41,M,Uttar Pradesh,Kanpur,Yes,17757,OP_99991,39.09,Update,Rejected,2025-11-03 22:34:00,22,0,-1,Anomaly
+75bc9f2f-ea85-4b04-9b19-c64683f2c4de,41,O,Bihar,Patna,Yes,56551,OP_99991,11.34,Update,Rejected,2025-11-02 23:38:00,23,0,-1,Anomaly
+e28e9b94-f364-4106-828d-49c4f2610eee,89,M,Delhi,New Delhi,Yes,287,OP_1255,90.06,New,Approved,2025-06-22 09:26:00,9,1,-1,Anomaly
+e7b1bf6f-b00b-4d7b-a556-2d328e1e0df7,41,F,Delhi,New Delhi,Yes,36977,OP_1275,97.07,New,Approved,2025-07-15 09:09:00,9,1,-1,Anomaly
+d145b303-2c50-42e0-b64e-e7139c8353c3,77,M,Maharashtra,Pune,Yes,96049,OP_99991,10.29,Update,Rejected,2025-05-15 22:22:00,22,0,-1,Anomaly
+cd4e66ef-3389-4a4c-a5d0-2f3d50c25920,87,M,Delhi,New Delhi,Yes,34367,OP_1765,98.35,New,Approved,2025-06-28 10:03:00,10,1,-1,Anomaly
+dcfe25ed-240d-40c0-b8e4-60e5caf69b82,33,F,Maharashtra,Nagpur,Yes,17757,OP_99991,11.74,Update,Rejected,2025-03-21 23:20:00,23,0,-1,Anomaly
+a7406857-773e-4b45-90e3-42b278440879,15,M,Delhi,North Delhi,Yes,8016,OP_1558,96.75,New,Approved,2025-08-22 17:18:00,17,1,-1,Anomaly
+665a5391-6c95-4afb-97d3-af64278011fb,4,F,Maharashtra,Nagpur,Yes,52465,OP_1876,79.15,New,Approved,2025-11-16 17:50:00,17,1,-1,Anomaly
+33458848-9328-4414-8268-59732c061f9a,21,M,Karnataka,Mysore,Yes,83193,OP_99991,19.48,New,Rejected,2025-03-12 22:48:00,22,1,-1,Anomaly
+71e38c18-694b-451c-a664-342433beab1f,5,M,Karnataka,Mysore,Yes,38099,OP_1781,82.26,New,Approved,2025-08-28 17:25:00,17,1,-1,Anomaly
+0458554b-9ea8-4586-ae0b-2be0ec7c4a0f,73,M,Maharashtra,Nagpur,Yes,17642,OP_99991,16.85,Update,Rejected,2025-12-22 22:15:00,22,0,-1,Anomaly
+b9baa49a-1131-4649-9430-2e4d6d76cab3,38,F,Uttar Pradesh,Kanpur,Yes,17757,OP_99991,22.84,Update,Rejected,2025-09-15 23:30:00,23,0,-1,Anomaly
+0e1a27ab-bb5d-403b-b370-50ea94d68821,2,F,Karnataka,Bangalore,Yes,56295,OP_1957,73.82,New,Approved,2025-12-27 09:09:00,9,1,-1,Anomaly
+5c1c7b61-e4c8-4b99-88e7-ada57dc26aa1,83,M,Maharashtra,Pune,Yes,90239,OP_1891,78.35,New,Approved,2025-12-15 09:12:00,9,1,-1,Anomaly
+06aa9380-3ca2-4c17-85b8-8b4243c56e3a,33,M,Karnataka,Bangalore,Yes,31286,OP_1569,70.35,New,Approved,2025-10-15 17:56:00,17,1,-1,Anomaly
+0cc970fe-b884-4612-8376-1f687969b876,55,F,Delhi,New Delhi,Yes,61976,OP_99991,16.88,New,Rejected,2025-07-13 23:10:00,23,1,-1,Anomaly
+b1c38990-a8e7-434c-b613-fd63589ad28c,86,M,Uttar Pradesh,Varanasi,Yes,31138,OP_1934,96.52,New,Approved,2025-03-03 09:47:00,9,1,-1,Anomaly
+1d1535b8-22e3-464a-87b6-058f0718502f,79,M,Karnataka,Bangalore,Yes,86278,OP_99991,25.78,New,Rejected,2025-03-29 22:23:00,22,1,-1,Anomaly
+53a7d4dc-6148-4cc7-86de-2be6f48ccec0,25,F,Karnataka,Bangalore,Yes,17757,OP_99991,23.04,New,Rejected,2025-12-18 22:51:00,22,1,-1,Anomaly
+b41994ec-994c-400c-8c7c-0b2468825b99,51,M,Maharashtra,Mumbai,Yes,58206,OP_99991,29.05,New,Rejected,2025-07-29 22:32:00,22,1,-1,Anomaly
+1390c895-2b72-4e23-9081-b2b469a88a09,88,M,Maharashtra,Mumbai,Yes,54201,OP_1602,86.78,New,Approved,2025-08-17 17:19:00,17,1,-1,Anomaly
+8a13c6de-8fc1-4af8-abcc-b3afb6aff57f,80,F,Maharashtra,Nagpur,Yes,68869,OP_99991,35.61,New,Rejected,2025-01-01 23:46:00,23,1,-1,Anomaly
+ddf58434-879b-4b3d-bef8-d045fad65e4d,1,M,Delhi,New Delhi,Yes,77542,OP_1366,70.26,Update,Approved,2025-01-04 09:35:00,9,0,-1,Anomaly
+2b1f9a11-21a2-4e2d-86f4-b50d19f10e44,15,F,Uttar Pradesh,Lucknow,Yes,92952,OP_1736,95.44,New,Approved,2025-04-21 09:14:00,9,1,-1,Anomaly
+787c626e-5a28-4d58-833f-068f7a0b65a3,9,F,Uttar Pradesh,Varanasi,Yes,33946,OP_1692,71.65,New,Approved,2025-04-10 09:02:00,9,1,-1,Anomaly
+2a213cb1-51dd-4c46-b431-77da0304bd22,37,M,Karnataka,Mysore,Yes,17757,OP_99991,13.01,Update,Rejected,2025-03-04 22:12:00,22,0,-1,Anomaly
+4a34a3e2-bfcc-4dd8-b390-1e579485ac6a,89,F,Bihar,Gaya,Yes,47906,OP_1646,71.69,New,Approved,2025-12-28 14:02:00,14,1,-1,Anomaly
+4810c062-83d4-4bd4-af5a-0d1246176964,0,M,Maharashtra,Pune,Yes,98845,OP_1597,92.18,New,Approved,2025-06-25 10:43:00,10,1,-1,Anomaly
+918637f6-f1af-4e5d-b10b-0ab810fcae12,67,F,Delhi,New Delhi,Yes,36561,OP_1190,98.47,New,Approved,2025-08-16 17:12:00,17,1,-1,Anomaly
+2e00c979-2439-43c3-85ad-5f001c092e12,15,M,Karnataka,Mysore,Yes,36147,OP_99991,30.76,Update,Rejected,2025-05-26 23:07:00,23,0,-1,Anomaly
+f4113306-8a1f-4296-ab28-e37ae39499c8,85,M,Karnataka,Mysore,Yes,74466,OP_1907,97.83,New,Approved,2025-07-01 12:42:00,12,1,-1,Anomaly
+3767f581-a5a2-42f0-a984-e0d4a43088c5,3,F,Uttar Pradesh,Varanasi,Yes,72408,OP_1041,98.6,New,Approved,2025-08-01 12:19:00,12,1,-1,Anomaly
+f3413dde-5efd-4630-b998-e79375a284c1,89,M,Delhi,North Delhi,Yes,54771,OP_1357,71.31,New,Approved,2025-07-28 10:28:00,10,1,-1,Anomaly
+5e9c8134-8de8-4ab8-bb3d-b44c68070034,57,F,Uttar Pradesh,Lucknow,Yes,79258,OP_99991,37.44,Update,Rejected,2025-12-23 22:43:00,22,0,-1,Anomaly
+45023eca-cc77-4061-a702-7d840958dd22,6,M,Bihar,Patna,Yes,17586,OP_1844,70.4,Update,Approved,2025-07-20 09:07:00,9,0,-1,Anomaly
+8d836db6-ec75-4f57-80fb-1c2af6e433d3,6,F,Maharashtra,Pune,Yes,70569,OP_1715,70.82,New,Approved,2025-05-20 17:01:00,17,1,-1,Anomaly
+95a72d6d-a8aa-4ca7-9506-1b2853d38686,3,F,Uttar Pradesh,Kanpur,Yes,36266,OP_1202,72.72,New,Approved,2025-04-17 12:01:00,12,1,-1,Anomaly
+8badd377-b123-46db-b6fe-9f85c93133e3,9,F,Delhi,New Delhi,Yes,7710,OP_1898,70.01,New,Approved,2025-01-18 15:54:00,15,1,-1,Anomaly
+84b80f96-35c1-4439-85d2-ce13bf334566,86,M,Karnataka,Bangalore,Yes,84823,OP_1567,84.68,New,Approved,2025-05-19 09:12:00,9,1,-1,Anomaly
+9c803ffd-d144-4aec-bf11-54b4d113ac8b,30,M,Maharashtra,Mumbai,Yes,17757,OP_99991,14.08,Update,Rejected,2025-04-28 22:35:00,22,0,-1,Anomaly
+05e6dc2d-0f08-42b7-9136-2c375ea68d68,1,F,Maharashtra,Pune,Yes,67620,OP_1993,96.16,Update,Approved,2025-10-09 09:24:00,9,0,-1,Anomaly
+19970056-1b96-4321-a033-343216fc64d3,87,F,Delhi,North Delhi,Yes,85887,OP_1050,94.56,New,Approved,2025-06-02 09:21:00,9,1,-1,Anomaly
+75367b9b-e3be-4a25-b6a2-ed6940d57377,7,F,Maharashtra,Pune,Yes,61914,OP_99991,36.47,Update,Rejected,2025-01-26 22:01:00,22,0,-1,Anomaly
+2cae5aea-7c36-4fcc-8036-bed3aff378f8,75,F,Maharashtra,Nagpur,Yes,60315,OP_99991,10.04,New,Rejected,2025-07-28 23:00:00,23,1,-1,Anomaly
+617dbab3-d7d2-4399-b2f2-b6f3f7b036eb,85,F,Uttar Pradesh,Lucknow,Yes,71846,OP_1623,98.01,New,Approved,2025-06-12 14:40:00,14,1,-1,Anomaly
+ca28eb0b-d122-4ba9-a6ab-758149b426ec,89,F,Bihar,Gaya,Yes,74841,OP_1688,70.25,New,Approved,2025-03-13 17:35:00,17,1,-1,Anomaly
+66e3f03d-c3f5-4fb5-b0e6-34bbff232bb7,4,F,Delhi,New Delhi,Yes,59502,OP_1728,70.55,New,Approved,2025-05-31 09:34:00,9,1,-1,Anomaly
+bb64fd41-6b39-4f5f-aeea-16eefad42d89,39,M,Delhi,North Delhi,Yes,17757,OP_99991,19.45,Update,Rejected,2025-03-02 22:36:00,22,0,-1,Anomaly
+5215b42c-f075-4173-8505-9e46d86687d4,2,F,Bihar,Gaya,Yes,64338,OP_1158,86.66,New,Approved,2025-12-05 17:21:00,17,1,-1,Anomaly
+9e6393ec-8e9e-493b-ab45-35229e97b179,43,F,Karnataka,Mysore,Yes,10216,OP_99991,20.83,Update,Rejected,2025-10-21 22:45:00,22,0,-1,Anomaly
+5e3d8e01-ecfe-424d-ae2c-e2be569c8fba,89,M,Karnataka,Mysore,Yes,9245,OP_1719,98.83,New,Approved,2025-06-26 14:46:00,14,1,-1,Anomaly
+dc72bf3f-678f-4644-81ef-d0e72acb6e64,7,F,Bihar,Patna,Yes,37302,OP_1046,70.96,New,Approved,2025-01-03 16:22:00,16,1,-1,Anomaly
+ef990fbf-ea11-438a-bf6b-4e9f228972a1,79,M,Karnataka,Bangalore,Yes,52575,OP_99991,18.36,Update,Rejected,2025-12-31 23:28:00,23,0,-1,Anomaly
+fc2392e9-458a-4326-b7ad-b3a8810e73f4,81,F,Maharashtra,Mumbai,Yes,77998,OP_1420,98.58,New,Approved,2025-10-06 12:51:00,12,1,-1,Anomaly
+eb62d0b0-39c3-4c5f-b61b-f988b63dad2a,80,F,Delhi,New Delhi,Yes,33541,OP_1876,93.71,New,Approved,2025-05-06 09:57:00,9,1,-1,Anomaly
+2ec359d3-a9ae-4911-93fb-8719d05f8215,44,M,Bihar,Gaya,Yes,17757,OP_99991,36.03,Update,Rejected,2025-01-26 23:01:00,23,0,-1,Anomaly
+7de4d4e1-afbf-4b13-ba35-7ce90e74ab2d,76,M,Delhi,North Delhi,Yes,60020,OP_1669,98.42,New,Approved,2025-05-14 09:35:00,9,1,-1,Anomaly
+988da860-0a45-4428-b193-cf51d502d5a2,79,F,Maharashtra,Mumbai,Yes,13587,OP_99991,17.65,Update,Rejected,2025-07-21 23:14:00,23,0,-1,Anomaly
+fcb3caee-20eb-4e13-be9a-28f0a4cd4756,86,M,Delhi,North Delhi,Yes,8444,OP_99991,33.02,Update,Rejected,2025-10-27 23:27:00,23,0,-1,Anomaly
+393f1319-18eb-453b-a091-38cf7567f272,83,F,Karnataka,Mysore,Yes,87680,OP_1813,98.25,New,Approved,2025-05-27 09:11:00,9,1,-1,Anomaly
+16f48ff3-227c-47bc-b6af-63f72910bf63,36,M,Uttar Pradesh,Lucknow,Yes,17757,OP_99991,20.12,Update,Rejected,2025-10-30 22:06:00,22,0,-1,Anomaly
+ac3e4525-18a1-4556-ba13-8e7303c30e5f,2,M,Uttar Pradesh,Kanpur,Yes,95413,OP_1165,85.83,New,Approved,2025-12-28 16:37:00,16,1,-1,Anomaly
+ecaa35c1-7f9e-4c66-af90-5c970e7b952c,2,F,Bihar,Gaya,Yes,50447,OP_1862,74.53,New,Approved,2025-08-22 09:26:00,9,1,-1,Anomaly
+43e131ce-ebe4-47df-9eff-8d3f733fe063,71,F,Maharashtra,Mumbai,Yes,35853,OP_99991,21.89,Update,Rejected,2025-02-05 23:07:00,23,0,-1,Anomaly
+b772c169-59f6-45e0-b16e-39aa59b3f90f,73,M,Uttar Pradesh,Kanpur,Yes,54876,OP_99991,21.12,New,Rejected,2025-07-29 23:20:00,23,1,-1,Anomaly
+1f50fdd2-896e-4436-bfc9-1391d0c76ce2,30,M,Maharashtra,Pune,Yes,17757,OP_99991,24.82,Update,Rejected,2025-03-28 23:55:00,23,0,-1,Anomaly
+d05ca5a0-33c1-4e7d-a01a-1eea1c9cf406,86,F,Bihar,Patna,Yes,70179,OP_1511,73.27,New,Approved,2025-07-07 17:17:00,17,1,-1,Anomaly
+74a87677-094d-4c7c-a56e-178edcfd6bd3,13,F,Bihar,Patna,Yes,73643,OP_99991,16.62,Update,Rejected,2025-05-04 23:46:00,23,0,-1,Anomaly
+55c0e60f-8a58-42ad-8b1b-8c6542cfa1eb,88,F,Bihar,Gaya,Yes,2868,OP_1979,94.34,New,Approved,2025-07-23 16:24:00,16,1,-1,Anomaly
+285b382c-de37-4f63-b979-3c62449da137,8,F,Karnataka,Mysore,Yes,13619,OP_1826,98.68,New,Approved,2025-09-09 15:05:00,15,1,-1,Anomaly
+ffda3962-4c98-42b4-a3e4-fe23329b96b5,88,M,Delhi,North Delhi,Yes,68912,OP_1288,70.64,Update,Approved,2025-05-13 09:23:00,9,0,-1,Anomaly
+5e4bd262-a7f2-4c0e-8d6a-1c197e3dff5c,3,M,Delhi,New Delhi,Yes,55442,OP_99991,33.34,Update,Rejected,2025-12-27 23:39:00,23,0,-1,Anomaly
+4a3cb174-1b50-4cc3-8772-c36132231885,2,F,Uttar Pradesh,Lucknow,Yes,95745,OP_1000,98.76,New,Approved,2025-12-07 14:59:00,14,1,-1,Anomaly
+fbe8434d-ab94-48f4-b765-140670c7af23,89,M,Bihar,Patna,Yes,70713,OP_1403,96.98,New,Approved,2025-06-29 12:36:00,12,1,-1,Anomaly
+a1197153-c52b-45b6-af62-950171671e39,43,F,Karnataka,Mysore,Yes,17757,OP_99991,11.26,New,Rejected,2025-02-03 23:07:00,23,1,-1,Anomaly
+c97f0633-4218-4255-95f1-f9dc4e465240,17,F,Delhi,North Delhi,Yes,3191,OP_99991,33.46,Update,Rejected,2025-11-26 22:27:00,22,0,-1,Anomaly
+7206379d-51e3-41f4-8ba1-2ff79b73fd45,3,F,Uttar Pradesh,Varanasi,Yes,40000,OP_1531,78.63,New,Approved,2025-07-20 17:25:00,17,1,-1,Anomaly
+ea227bed-a1ab-4e54-abdd-fa343c3ed77d,71,F,Uttar Pradesh,Lucknow,Yes,88656,OP_99991,38.18,Update,Rejected,2025-11-07 22:00:00,22,0,-1,Anomaly
+97cf17d8-77e7-4ff9-a9e8-a4216c6c680c,8,M,Uttar Pradesh,Lucknow,Yes,85616,OP_1896,97.44,New,Approved,2025-10-24 09:37:00,9,1,-1,Anomaly
+3d49c59b-7bd3-45c9-991f-aff56905521b,39,M,Uttar Pradesh,Varanasi,Yes,17757,OP_99991,22.95,Update,Rejected,2025-10-25 23:40:00,23,0,-1,Anomaly
+f3cbabef-ba32-4335-882d-2d71b81e8e93,74,M,Uttar Pradesh,Varanasi,Yes,57683,OP_1348,71.83,New,Approved,2025-01-03 09:17:00,9,1,-1,Anomaly
+935c9369-ac83-417e-9090-b9bcfeca2513,89,F,Karnataka,Bangalore,Yes,46166,OP_99991,13.3,Update,Rejected,2025-04-25 23:38:00,23,0,-1,Anomaly
+2e9a95ec-e21c-4211-9502-35127a215c3e,8,F,Uttar Pradesh,Lucknow,Yes,17474,OP_1441,72.42,New,Approved,2025-07-09 16:53:00,16,1,-1,Anomaly
+aac62823-377c-4160-b82a-4abbcc9c57a6,1,F,Karnataka,Mysore,Yes,53537,OP_1165,98.77,New,Approved,2025-01-27 10:41:00,10,1,-1,Anomaly
+d9a9c395-e0a1-4920-b5b3-b7d47df30cb1,73,M,Bihar,Patna,Yes,97345,OP_99991,20.2,Update,Rejected,2025-12-16 22:35:00,22,0,-1,Anomaly
+8d360207-6704-48b1-a308-6d566705a768,3,M,Delhi,New Delhi,Yes,36795,OP_1803,70.92,New,Approved,2025-07-31 12:57:00,12,1,-1,Anomaly
+9fda3e0f-bcad-4c76-9442-d76f43f333dd,8,F,Karnataka,Mysore,Yes,8845,OP_1103,96.65,New,Approved,2025-08-08 09:19:00,9,1,-1,Anomaly
+577bdcce-cafb-408a-9338-add51100ec85,59,O,Uttar Pradesh,Varanasi,Yes,50415,OP_1659,95.28,New,Approved,2025-06-23 09:54:00,9,1,-1,Anomaly
+a5d77d12-8082-47c5-8e48-3f23cdc86461,41,F,Maharashtra,Pune,Yes,17757,OP_99991,17.56,Update,Rejected,2025-04-19 22:58:00,22,0,-1,Anomaly
+4bc53f43-c6b0-4691-8499-7f7e36c44182,13,M,Uttar Pradesh,Kanpur,Yes,64303,OP_99991,29.06,Update,Rejected,2025-04-30 22:59:00,22,0,-1,Anomaly
+349c715f-2144-4bcd-a63f-85e26f412184,7,M,Bihar,Patna,Yes,50219,OP_99991,37.02,New,Rejected,2025-08-13 23:21:00,23,1,-1,Anomaly
+823fddfb-4a06-40cd-9f36-12f08d1ec92e,26,M,Bihar,Patna,Yes,17757,OP_99991,33.15,Update,Rejected,2025-09-20 23:14:00,23,0,-1,Anomaly
+140562c9-b16f-4ded-a4f2-1f163398f15a,5,F,Delhi,North Delhi,Yes,75757,OP_1015,98.76,New,Approved,2025-02-17 14:58:00,14,1,-1,Anomaly
+09308eee-fedf-4945-8872-b23b57cdaed8,11,F,Uttar Pradesh,Kanpur,Yes,77260,OP_1558,70.29,New,Approved,2025-03-27 16:11:00,16,1,-1,Anomaly
+c7167669-af79-461b-ac64-fd5673d645b1,74,F,Karnataka,Bangalore,Yes,99710,OP_99991,36.52,Update,Rejected,2025-03-22 23:57:00,23,0,-1,Anomaly
+cea543ed-268b-4835-8c84-93d34d007ae7,37,M,Delhi,North Delhi,Yes,10151,OP_99991,39.68,New,Rejected,2025-08-26 23:52:00,23,1,-1,Anomaly
+f288a54c-4b6b-4df5-bd52-2595387f6fc7,88,M,Uttar Pradesh,Lucknow,Yes,81051,OP_1965,95.5,Update,Approved,2025-03-20 09:05:00,9,0,-1,Anomaly
+04e9c38a-7e84-4593-834c-8908879c250a,26,F,Delhi,New Delhi,Yes,17757,OP_99991,13.94,Update,Rejected,2025-07-30 22:35:00,22,0,-1,Anomaly
+05b6cae2-63cc-4967-8794-3168730c7d77,89,F,Karnataka,Mysore,Yes,67134,OP_99991,23.98,New,Rejected,2025-12-24 23:48:00,23,1,-1,Anomaly
+60a8c1f0-3f88-4ab2-9e4b-e30c13ded3a6,85,M,Maharashtra,Pune,Yes,71729,OP_1369,84.09,New,Approved,2025-02-05 09:17:00,9,1,-1,Anomaly
+6ab0a6e3-beaa-4d30-b6ea-a460f1115c35,57,M,Delhi,New Delhi,Yes,10332,OP_1007,96.19,New,Approved,2025-07-10 09:04:00,9,1,-1,Anomaly
+5915fc00-5487-43ed-adc5-3d77ca982b8d,41,F,Uttar Pradesh,Varanasi,Yes,74029,OP_1591,70.16,New,Approved,2025-05-30 09:35:00,9,1,-1,Anomaly
+ce25e962-f28d-48ae-822f-6c1fa7a96316,53,M,Bihar,Gaya,Yes,65585,OP_99991,19.95,Update,Rejected,2025-02-09 22:14:00,22,0,-1,Anomaly
+05ef5862-6d1a-4e1f-86b0-f2e4a0798148,35,F,Uttar Pradesh,Varanasi,Yes,17757,OP_99991,20.45,Update,Rejected,2025-07-13 22:29:00,22,0,-1,Anomaly
+09cfcb73-708f-4eab-b09e-90fcf7fee99e,0,M,Bihar,Patna,Yes,27558,OP_1712,74.39,New,Approved,2025-02-20 16:17:00,16,1,-1,Anomaly
+1aed70aa-4536-4877-a496-6fcef1ccfcae,89,M,Maharashtra,Pune,Yes,8676,OP_1837,93.9,New,Approved,2025-04-18 10:29:00,10,1,-1,Anomaly
+ae909ea3-83b6-4ec8-b80b-0742b2b79973,4,M,Delhi,North Delhi,Yes,67005,OP_1369,70.67,New,Approved,2025-03-04 15:50:00,15,1,-1,Anomaly
+81f96642-55bd-4724-87f2-5bc5f61a0d32,11,F,Uttar Pradesh,Kanpur,Yes,53812,OP_1244,75.3,New,Approved,2025-10-30 09:34:00,9,1,-1,Anomaly
+6c4abafb-30d4-4735-a7d6-8500bc171f2e,28,M,Bihar,Patna,Yes,79988,OP_99991,31.53,New,Rejected,2025-10-24 22:03:00,22,1,-1,Anomaly
+8d69d9fc-8842-4169-9711-2d5f5b23dfb6,86,O,Maharashtra,Nagpur,Yes,83812,OP_1808,96.05,New,Approved,2025-09-04 10:48:00,10,1,-1,Anomaly
+a07def74-31aa-48db-b08a-0beb9244ea6d,84,M,Uttar Pradesh,Kanpur,Yes,74842,OP_1121,93.08,New,Approved,2025-11-08 17:45:00,17,1,-1,Anomaly
+8008e0d8-4c94-4f2e-9502-03178e21c854,8,F,Karnataka,Mysore,Yes,29030,OP_1729,75.29,New,Approved,2025-12-10 17:30:00,17,1,-1,Anomaly
+72f6a657-0531-40cf-86ed-93548409e19d,57,F,Karnataka,Bangalore,Yes,72969,OP_99991,38.55,Update,Rejected,2025-10-06 22:08:00,22,0,-1,Anomaly
+2b507994-67d7-4af0-8b3e-943c411c9cc2,1,F,Delhi,New Delhi,Yes,75686,OP_1803,82.28,New,Approved,2025-12-24 09:13:00,9,1,-1,Anomaly
+42941652-0dca-4ff2-92f5-ced90846d026,25,F,Uttar Pradesh,Kanpur,Yes,17757,OP_99991,12.91,Update,Rejected,2025-12-28 23:42:00,23,0,-1,Anomaly
+bf85a7bf-8e41-48bc-af41-a81d6b52b45f,89,M,Maharashtra,Nagpur,Yes,80970,OP_99991,20.98,New,Rejected,2025-02-17 23:21:00,23,1,-1,Anomaly
+780c4af7-10dc-470b-88a4-ebfe8106e346,2,F,Uttar Pradesh,Varanasi,Yes,82152,OP_1582,98.83,New,Approved,2025-12-19 16:58:00,16,1,-1,Anomaly
+d6056951-c6c6-4954-b263-a3c09759b76f,8,F,Karnataka,Mysore,Yes,4591,OP_99991,27.7,Update,Rejected,2025-03-04 23:36:00,23,0,-1,Anomaly
+c4062aaf-f717-46ad-ab2a-878bba2ac6d4,2,F,Bihar,Gaya,Yes,81379,OP_1222,70.93,New,Approved,2025-06-15 11:44:00,11,1,-1,Anomaly
+bacb6e1d-0dce-4256-a1f7-c07f3924b779,32,M,Bihar,Gaya,Yes,17757,OP_99991,25.47,New,Rejected,2025-06-15 10:19:00,10,1,-1,Anomaly
+04ebfb47-35f8-4412-beb8-07bb3148a594,1,F,Bihar,Gaya,Yes,13498,OP_1925,93.42,New,Approved,2025-06-15 10:29:00,10,1,-1,Anomaly
+05ef6dee-0a63-42fc-bae8-4e214a4f4fcf,0,O,Bihar,Gaya,Yes,91673,OP_1741,96.67,New,Approved,2025-06-15 10:10:00,10,1,-1,Anomaly
+06484932-a9ea-45b6-b1b4-1d1545d8484a,3,F,Bihar,Gaya,Yes,99466,OP_1503,96.93,New,Approved,2025-06-15 10:42:00,10,1,-1,Anomaly
+6424a637-36ad-4d1a-94da-e957658f4d25,0,F,Bihar,Gaya,Yes,78369,OP_1829,94.93,New,Approved,2025-06-15 11:03:00,11,1,-1,Anomaly
+6740ee1b-b3dd-4e68-aebc-381d63af8022,33,M,Delhi,North Delhi,Yes,68119,OP_99991,24.24,Update,Rejected,2025-12-29 22:40:00,22,0,-1,Anomaly
+7e3e7542-9bdd-4a12-b240-6b5f662665e7,0,M,Delhi,North Delhi,Yes,49580,OP_1853,98.52,New,Approved,2025-12-15 17:15:00,17,1,-1,Anomaly
+9341e70f-b2b2-467f-ad2a-57a52f5722c7,16,F,Bihar,Gaya,Yes,21722,OP_99991,15.52,New,Rejected,2025-08-08 23:57:00,23,1,-1,Anomaly
+7d51000a-805f-4db8-855e-4a0d58355795,4,F,Delhi,New Delhi,Yes,63405,OP_1414,70.21,New,Approved,2025-12-29 12:19:00,12,1,-1,Anomaly
+0bcf6903-579f-4c2b-ba7b-f8c6da9bdd43,31,M,Bihar,Gaya,Yes,17757,OP_99991,19.54,Update,Rejected,2025-04-04 23:46:00,23,0,-1,Anomaly
+e4fb52c4-f806-4386-947d-3b5cea7f50c9,1,F,Bihar,Gaya,Yes,55150,OP_1473,78.73,New,Approved,2025-02-20 09:59:00,9,1,-1,Anomaly
+4ac33391-f7ff-487f-8aca-243db038cbeb,0,M,Uttar Pradesh,Varanasi,Yes,85416,OP_1398,90.55,New,Approved,2025-03-03 09:06:00,9,1,-1,Anomaly
+62937e71-a995-475a-b7cc-efe4632e46ab,18,F,Bihar,Patna,Yes,45505,OP_1400,96.67,New,Approved,2025-11-28 17:54:00,17,1,-1,Anomaly
+2b177bf9-4c44-4308-b30a-ad530ba1c5e3,41,M,Maharashtra,Mumbai,Yes,53411,OP_99991,33.39,Update,Rejected,2025-11-13 22:20:00,22,0,-1,Anomaly
+7a01727f-0db1-4af1-bf52-8d6075b1d6f4,67,M,Maharashtra,Mumbai,Yes,268,OP_99991,18.37,New,Rejected,2025-09-10 22:34:00,22,1,-1,Anomaly
+c3bb72ee-d0a9-4554-b66f-08ffcd25db2f,2,F,Karnataka,Bangalore,Yes,82253,OP_1329,82.02,New,Approved,2025-07-07 09:00:00,9,1,-1,Anomaly
+1bbb5ee7-ae6d-4676-9c8b-639b82796ce3,37,F,Karnataka,Mysore,Yes,17757,OP_99991,15.71,Update,Rejected,2025-08-23 22:47:00,22,0,-1,Anomaly
+9390b892-37ec-411a-93e2-83dc24d9d477,5,F,Bihar,Patna,Yes,28066,OP_1471,70.1,Update,Approved,2025-07-21 09:41:00,9,0,-1,Anomaly
+270fd68e-6e81-4f44-8918-5bd91273031d,67,M,Maharashtra,Nagpur,Yes,66898,OP_99991,39.21,Update,Rejected,2025-01-13 22:10:00,22,0,-1,Anomaly
+72358e9b-2f24-45b5-b4de-31125311d298,78,F,Delhi,North Delhi,Yes,87943,OP_99991,27.03,New,Rejected,2025-03-09 23:18:00,23,1,-1,Anomaly
+cc1463e7-b363-472d-802d-0da893091aff,26,F,Bihar,Gaya,Yes,17757,OP_99991,28.25,Update,Rejected,2025-10-13 23:14:00,23,0,-1,Anomaly
+6a7d659e-6368-40b1-ac45-de406018e0c9,89,M,Maharashtra,Nagpur,Yes,62311,OP_1457,98.5,New,Approved,2025-10-07 10:40:00,10,1,-1,Anomaly
+795a8e52-b234-4bab-b232-cbbea27f9ca8,88,F,Delhi,New Delhi,Yes,59163,OP_1367,74.31,New,Approved,2025-01-21 17:25:00,17,1,-1,Anomaly
+2d812f86-0003-4718-9b06-445b3aaeed8b,53,F,Maharashtra,Pune,Yes,49729,OP_99991,13.26,Update,Rejected,2025-07-16 23:03:00,23,0,-1,Anomaly
+17147548-42a5-41de-bdef-7e7b9727e1aa,0,F,Bihar,Patna,Yes,29139,OP_1730,71.86,Update,Approved,2025-05-28 09:02:00,9,0,-1,Anomaly
+5cb0be8e-1e79-48e5-afff-e38ca84339cf,3,M,Bihar,Patna,Yes,67614,OP_1420,84.14,New,Approved,2025-01-03 09:51:00,9,1,-1,Anomaly
+254cd972-9531-4195-a4b4-b87dacf9fb77,78,F,Uttar Pradesh,Kanpur,Yes,41087,OP_99991,35.31,New,Rejected,2025-01-05 23:59:00,23,1,-1,Anomaly
+787b549c-8f84-4193-8280-9887bc3210c0,89,F,Karnataka,Bangalore,Yes,96541,OP_1751,97.54,New,Approved,2025-11-15 10:26:00,10,1,-1,Anomaly
+8975a6e7-65dc-4ea0-8783-fd0e4f0a6980,41,F,Maharashtra,Pune,Yes,17757,OP_99991,39.41,New,Rejected,2025-11-18 23:59:00,23,1,-1,Anomaly
+a70c688f-8ee9-4381-ba9f-ef939aee1c2e,0,F,Uttar Pradesh,Varanasi,Yes,39320,OP_1368,86.89,New,Approved,2025-06-21 17:02:00,17,1,-1,Anomaly
+7dc378a4-0502-45b0-9cde-a580494d9c54,0,F,Maharashtra,Pune,Yes,19997,OP_1902,75.44,New,Approved,2025-10-26 10:21:00,10,1,-1,Anomaly
+11ec590c-a892-4f60-a73a-2fc50d34394b,88,M,Delhi,New Delhi,Yes,64932,OP_1640,94.84,New,Approved,2025-08-15 15:15:00,15,1,-1,Anomaly
+c3164035-df3d-4064-bc80-e8a7dddac354,1,M,Maharashtra,Pune,Yes,74479,OP_1019,80.92,New,Approved,2025-06-25 17:17:00,17,1,-1,Anomaly
+dfba53c1-284e-4f68-b3a3-bb80b8520596,64,F,Delhi,North Delhi,Yes,84580,OP_99991,33.71,Update,Rejected,2025-12-06 22:13:00,22,0,-1,Anomaly
+a84004fb-a535-4934-93d0-9f500c4f08a4,79,F,Bihar,Gaya,Yes,4335,OP_1865,99.0,Update,Approved,2025-02-18 09:16:00,9,0,-1,Anomaly
+c05fe1b8-20ac-4f18-989a-b5d20cd2c3e6,76,M,Bihar,Gaya,Yes,43875,OP_1551,98.76,New,Approved,2025-08-25 15:14:00,15,1,-1,Anomaly
+6370da69-8cc4-42ee-8ade-c51385ba0816,67,F,Uttar Pradesh,Varanasi,Yes,5919,OP_99991,25.17,Update,Rejected,2025-11-06 22:06:00,22,0,-1,Anomaly
+15072cad-483a-4fe8-8bc6-c81a49493e89,88,M,Delhi,North Delhi,Yes,2856,OP_1790,73.51,New,Approved,2025-02-27 09:49:00,9,1,-1,Anomaly
+5bbd7c47-d923-4255-8918-ce260132dd4a,30,F,Karnataka,Bangalore,Yes,17757,OP_99991,28.71,Update,Rejected,2025-04-11 23:46:00,23,0,-1,Anomaly
+bd5f0f5a-3819-43ac-a5c8-546ccc697b39,88,F,Bihar,Patna,Yes,6957,OP_1346,85.62,New,Approved,2025-12-24 09:21:00,9,1,-1,Anomaly
+35fcc60c-8d41-4677-af73-3c06ed6b2889,1,F,Delhi,New Delhi,Yes,19060,OP_1605,94.94,New,Approved,2025-02-01 09:45:00,9,1,-1,Anomaly
+65062358-c79c-467b-af0b-38baf7d29fda,38,M,Bihar,Gaya,Yes,33830,OP_99991,11.55,New,Rejected,2025-05-30 23:43:00,23,1,-1,Anomaly
+54143e0a-a490-41e7-a43e-657b74b8b792,22,F,Bihar,Patna,Yes,46250,OP_99991,15.46,Update,Rejected,2025-03-24 23:49:00,23,0,-1,Anomaly
+265b3421-081b-48d4-acc1-7f25e18a8795,26,M,Karnataka,Mysore,Yes,17757,OP_99991,18.33,New,Rejected,2025-11-01 22:05:00,22,1,-1,Anomaly
+1c3262ed-e930-4ed6-8e29-11afe081b2d8,1,M,Maharashtra,Pune,Yes,72546,OP_1487,89.04,New,Approved,2025-10-23 16:09:00,16,1,-1,Anomaly
+84645795-2be0-4ed8-a95e-7be7a9d2f2cf,15,M,Maharashtra,Nagpur,Yes,67695,OP_1802,72.39,New,Approved,2025-05-31 17:47:00,17,1,-1,Anomaly
+9045af9a-f87e-4b3b-8234-a082552f9872,3,M,Delhi,North Delhi,Yes,17239,OP_1535,70.45,New,Approved,2025-01-05 16:53:00,16,1,-1,Anomaly

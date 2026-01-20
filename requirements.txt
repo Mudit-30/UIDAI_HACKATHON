@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+plotly
+faker
+jupyter
+seaborn
+matplotlib
+networkx
+dowhy
+streamlit
+streamlit-aggraph
+prophet
+pydeck
+watchdog
+streamlit-option-menu
